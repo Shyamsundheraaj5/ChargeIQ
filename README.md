@@ -331,10 +331,6 @@ npm run dev:complete     # All three services
 
 ---
 
-## License
-
-MIT License — see [LICENSE](./LICENSE) for details.
-
 ---
 
 **Happy Charging! ⚡🚗**
