@@ -330,6 +330,10 @@ npm run dev:complete     # All three services
 | Build fails on Vercel | Run `npm run build` locally first to catch TypeScript errors |
 
 ---
+## License
+
+MIT License — see [LICENSE](./LICENSE) for details.
+
 
 ---
 
